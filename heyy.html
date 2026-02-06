@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 2nd Anniversary, My Love ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Playfair+Display:wght@400;700&family=Quicksand:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --rose-red: #D4356E;
+            --deep-rose: #9B1B51;
+            --soft-pink: #FFE5EC;
+            --cream: #FFF5F7;
+            --gold: #D4AF37;
+            --dark: #2C1810;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--soft-pink) 100%);
+            color: var(--dark);
+            overflow-x: hidden;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><circle cx="10" cy="10" r="8" fill="%23D4356E" opacity="0.3"/></svg>') 10 10, auto;
+        }
+
+        /* Floating Rose Petals */
+        .petal {
+            position: fixed;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(ellipse at center, var(--rose-red) 0%, var(--deep-rose) 100%);
+            border-radius: 50% 0 50% 0;
+            opacity: 0.6;
+            pointer-events: none;
+            animation: fall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-100vh) rotate(0deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .rose-animation {
+            width: 200px;
+            height: 200px;
+            margin-bottom: 2rem;
+            animation: bloom 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes bloom {
+            0% {
+                transform: scale(0.9) rotate(-5deg);
+                filter: brightness(1);
+            }
+            100% {
+                transform: scale(1.1) rotate(5deg);
+                filter: brightness(1.2);
+            }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            color: var(--deep-rose);
+            margin-bottom: 1rem;
+            animation: fadeInDown 1.5s ease-out;
+            text-shadow: 2px 2px 4px rgba(212, 53, 110, 0.1);
+        }
+
+        .subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.2rem, 3vw, 2rem);
+            color: var(--rose-red);
+            margin-bottom: 2rem;
+            animation: fadeInUp 1.5s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Timer Section */
+        .timer-section {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            padding: 3rem 2rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(212, 53, 110, 0.2);
+            margin: 2rem auto;
+            max-width: 800px;
+            animation: slideIn 1s ease-out 0.6s both;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .timer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--deep-rose);
+            margin-bottom: 2rem;
+        }
+
+        .timer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .timer-box {
+            background: linear-gradient(135deg, var(--rose-red), var(--deep-rose));
+            color: white;
+            padding: 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(212, 53, 110, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .timer-box:hover {
+            transform: translateY(-10px) rotate(2deg);
+        }
+
+        .timer-number {
+            font-size: 3rem;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+            display: block;
+        }
+
+        .timer-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Memory Cards Section */
+        .memories-section {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--deep-rose);
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .memory-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(212, 53, 110, 0.15);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .memory-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--rose-red), var(--gold));
+            transform: scaleX(0);
+            transition: transform 0.4s ease;
+        }
+
+        .memory-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .memory-card:hover {
+            transform: translateY(-15px) rotate(-2deg);
+            box-shadow: 0 25px 60px rgba(212, 53, 110, 0.3);
+        }
+
+        .memory-emoji {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .memory-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--deep-rose);
+            margin-bottom: 0.5rem;
+        }
+
+        .memory-text {
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Interactive Love Button */
+        .love-button-section {
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        .love-button {
+            font-family: 'Playfair Display', serif;
+            background: linear-gradient(135deg, var(--rose-red), var(--deep-rose));
+            color: white;
+            border: none;
+            padding: 1.5rem 3rem;
+            font-size: 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 15px 40px rgba(212, 53, 110, 0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .love-button::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .love-button:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .love-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 20px 60px rgba(212, 53, 110, 0.6);
+        }
+
+        .love-button span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Love Message Popup */
+        .popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: 0 30px 80px rgba(212, 53, 110, 0.4);
+            z-index: 1000;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .popup.active {
+            display: block;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .popup-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(44, 24, 16, 0.7);
+            backdrop-filter: blur(5px);
+            z-index: 999;
+        }
+
+        .popup-overlay.active {
+            display: block;
+        }
+
+        .popup h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--deep-rose);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .popup p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: var(--dark);
+            margin-bottom: 2rem;
+        }
+
+        .close-popup {
+            background: var(--rose-red);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .close-popup:hover {
+            background: var(--deep-rose);
+            transform: scale(1.05);
+        }
+
+        /* Heart Rain Effect */
+        .heart {
+            position: fixed;
+            font-size: 2rem;
+            pointer-events: none;
+            animation: heartFall 3s linear;
+            z-index: 9999;
+        }
+
+        @keyframes heartFall {
+            0% {
+                transform: translateY(-100vh) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Falling Roses */
+        .falling-rose {
+            position: fixed;
+            font-size: 3rem;
+            pointer-events: none;
+            z-index: 9999;
+            animation: roseFall 4s ease-in;
+        }
+
+        @keyframes roseFall {
+            0% {
+                transform: translateY(-100vh) rotate(0deg) scale(0.5);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(100vh) rotate(720deg) scale(1);
+                opacity: 0;
+            }
+        }
+
+        /* Bouquet Container */
+        .bouquet-container {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0);
+            z-index: 10000;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .bouquet-container.active {
+            display: block;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        .bouquet-wrapper {
+            position: relative;
+            background: white;
+            padding: 3rem;
+            border-radius: 30px;
+            box-shadow: 0 30px 100px rgba(212, 53, 110, 0.5);
+            text-align: center;
+        }
+
+        .bouquet-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--deep-rose);
+            margin-bottom: 1rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .bouquet-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            color: var(--rose-red);
+            margin-bottom: 2rem;
+        }
+
+        .bouquet-svg {
+            width: 300px;
+            height: 400px;
+            margin: 0 auto;
+            animation: bouquetAppear 1s ease-out 0.3s both;
+        }
+
+        @keyframes bouquetAppear {
+            0% {
+                transform: translateY(50px) scale(0.8);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0) scale(1);
+                opacity: 1;
+            }
+        }
+
+        .rose-stem {
+            animation: growStem 0.8s ease-out forwards;
+            transform-origin: bottom;
+        }
+
+        @keyframes growStem {
+            0% {
+                transform: scaleY(0);
+            }
+            100% {
+                transform: scaleY(1);
+            }
+        }
+
+        .rose-bloom {
+            animation: bloom-in 0.6s ease-out forwards;
+            transform-origin: center;
+        }
+
+        @keyframes bloom-in {
+            0% {
+                transform: scale(0) rotate(-180deg);
+                opacity: 0;
+            }
+            100% {
+                transform: scale(1) rotate(0deg);
+                opacity: 1;
+            }
+        }
+
+        .close-bouquet {
+            margin-top: 2rem;
+            background: var(--rose-red);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-family: 'Quicksand', sans-serif;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(212, 53, 110, 0.3);
+        }
+
+        .close-bouquet:hover {
+            background: var(--deep-rose);
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(212, 53, 110, 0.5);
+        }
+
+        .bouquet-message {
+            font-size: 1.1rem;
+            color: var(--dark);
+            margin: 1.5rem 0;
+            line-height: 1.6;
+            max-width: 400px;
+            margin: 1.5rem auto;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 2rem;
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        footer p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            color: var(--deep-rose);
+        }
+
+        .signature {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            margin-top: 1rem;
+            color: var(--rose-red);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .timer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .memory-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Rose Petals -->
+    <div id="petals-container"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="rose-animation">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="roseGradient">
+                        <stop offset="0%" style="stop-color:#FF6B9D;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#D4356E;stop-opacity:1" />
+                    </radialGradient>
+                </defs>
+                <!-- Rose petals -->
+                <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)" transform="rotate(-30 100 80)"/>
+                <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)" transform="rotate(30 100 80)"/>
+                <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)" transform="rotate(90 100 80)"/>
+                <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)" transform="rotate(150 100 80)"/>
+                <ellipse cx="100" cy="80" rx="30" ry="40" fill="url(#roseGradient)" transform="rotate(210 100 80)"/>
+                <circle cx="100" cy="80" r="15" fill="#FFE5EC"/>
+                <!-- Stem -->
+                <rect x="95" y="100" width="10" height="80" fill="#4A7C59" rx="5"/>
+                <!-- Leaves -->
+                <ellipse cx="85" cy="130" rx="15" ry="8" fill="#5C9A6B" transform="rotate(-45 85 130)"/>
+                <ellipse cx="115" cy="150" rx="15" ry="8" fill="#5C9A6B" transform="rotate(45 115 150)"/>
+            </svg>
+        </div>
+        
+        <h1>Happy 2nd Anniversary</h1>
+        <p class="subtitle">My Dearest Love, on this special Rose Day 🌹</p>
+        
+        <div class="timer-section">
+            <h2 class="timer-title">Two Beautiful Years Together</h2>
+            <div class="timer-grid">
+                <div class="timer-box">
+                    <span class="timer-number" id="years">2</span>
+                    <span class="timer-label">Years</span>
+                </div>
+                <div class="timer-box">
+                    <span class="timer-number" id="months">24</span>
+                    <span class="timer-label">Months</span>
+                </div>
+                <div class="timer-box">
+                    <span class="timer-number" id="days">730</span>
+                    <span class="timer-label">Days</span>
+                </div>
+                <div class="timer-box">
+                    <span class="timer-number" id="hours">17520</span>
+                    <span class="timer-label">Hours</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section class="memories-section">
+        <h2 class="section-title">Our Beautiful Journey</h2>
+        <div class="memory-grid">
+            <div class="memory-card">
+                <span class="memory-emoji">💑</span>
+                <h3 class="memory-title">First Meeting</h3>
+                <p class="memory-text">The moment our eyes met, I knew you were someone special. That day changed my life forever.</p>
+            </div>
+            <div class="memory-card">
+                <span class="memory-emoji">💕</span>
+                <h3 class="memory-title">Endless Laughter</h3>
+                <p class="memory-text">Every moment with you is filled with joy and laughter. You make even the ordinary days extraordinary.</p>
+            </div>
+            <div class="memory-card">
+                <span class="memory-emoji">🌟</span>
+                <h3 class="memory-title">Growing Together</h3>
+                <p class="memory-text">Through ups and downs, we've grown stronger together. You're my best friend and my soulmate.</p>
+            </div>
+            <div class="memory-card">
+                <span class="memory-emoji">🎁</span>
+                <h3 class="memory-title">Little Surprises</h3>
+                <p class="memory-text">The thoughtful gestures, sweet notes, and unexpected surprises that make my heart skip a beat.</p>
+            </div>
+            <div class="memory-card">
+                <span class="memory-emoji">🌈</span>
+                <h3 class="memory-title">Dreams & Plans</h3>
+                <p class="memory-text">Building our future together, one dream at a time. I can't wait to see what adventures await us.</p>
+            </div>
+            <div class="memory-card">
+                <span class="memory-emoji">❤️</span>
+                <h3 class="memory-title">Unconditional Love</h3>
+                <p class="memory-text">Your love has transformed my world. Thank you for being my everything, today and always.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Love Button -->
+    <section class="love-button-section">
+        <button class="love-button" id="loveButton">
+            <span>Click to See My Love Message 💖</span>
+        </button>
+        
+        <div style="margin-top: 2rem;">
+            <button class="love-button" id="roseButton" style="background: linear-gradient(135deg, #FF1493, #C71585);">
+                <span>🌹 Click for Your Rose Day Surprise 🌹</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Popup Message -->
+    <div class="popup-overlay" id="popupOverlay"></div>
+    <div class="popup" id="popup">
+        <h2>To My Beautiful Love 🌹</h2>
+        <p>
+            Two years ago, you walked into my life and filled it with colors I never knew existed. 
+            Every day with you is a blessing, every moment a treasure. You are my sunshine on cloudy days, 
+            my anchor in stormy seas, and my greatest adventure. Thank you for loving me, supporting me, 
+            and being the most amazing person I know. Here's to forever with you, my love. 
+            Happy Anniversary! ❤️
+        </p>
+        <button class="close-popup" id="closePopup">Close</button>
+    </div>
+
+    <!-- Bouquet Container -->
+    <div class="popup-overlay" id="bouquetOverlay"></div>
+    <div class="bouquet-container" id="bouquetContainer">
+        <div class="bouquet-wrapper">
+            <h2 class="bouquet-title">Happy Rose Day, My Love! 🌹</h2>
+            <p class="bouquet-subtitle">A beautiful bouquet for the most beautiful person</p>
+            
+            <svg class="bouquet-svg" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <radialGradient id="rose1">
+                        <stop offset="0%" style="stop-color:#FF1493;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#C71585;stop-opacity:1" />
+                    </radialGradient>
+                    <radialGradient id="rose2">
+                        <stop offset="0%" style="stop-color:#FF69B4;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FF1493;stop-opacity:1" />
+                    </radialGradient>
+                    <radialGradient id="rose3">
+                        <stop offset="0%" style="stop-color:#FFB6C1;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FF69B4;stop-opacity:1" />
+                    </radialGradient>
+                    <linearGradient id="ribbon">
+                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                
+                <!-- Stems -->
+                <rect class="rose-stem" x="140" y="150" width="6" height="200" fill="#2D5016" rx="3" style="animation-delay: 0.1s"/>
+                <rect class="rose-stem" x="110" y="170" width="6" height="180" fill="#2D5016" rx="3" style="animation-delay: 0.2s"/>
+                <rect class="rose-stem" x="170" y="160" width="6" height="190" fill="#2D5016" rx="3" style="animation-delay: 0.15s"/>
+                <rect class="rose-stem" x="85" y="190" width="6" height="160" fill="#2D5016" rx="3" style="animation-delay: 0.25s"/>
+                <rect class="rose-stem" x="195" y="185" width="6" height="165" fill="#2D5016" rx="3" style="animation-delay: 0.18s"/>
+                <rect class="rose-stem" x="125" y="200" width="6" height="150" fill="#2D5016" rx="3" style="animation-delay: 0.3s"/>
+                <rect class="rose-stem" x="155" y="195" width="6" height="155" fill="#2D5016" rx="3" style="animation-delay: 0.22s"/>
+                
+                <!-- Leaves -->
+                <ellipse cx="135" cy="220" rx="12" ry="6" fill="#4A7C59" transform="rotate(-45 135 220)" style="animation-delay: 0.4s" class="rose-bloom"/>
+                <ellipse cx="175" cy="230" rx="12" ry="6" fill="#4A7C59" transform="rotate(45 175 230)" style="animation-delay: 0.42s" class="rose-bloom"/>
+                <ellipse cx="105" cy="250" rx="12" ry="6" fill="#4A7C59" transform="rotate(-30 105 250)" style="animation-delay: 0.44s" class="rose-bloom"/>
+                <ellipse cx="200" cy="255" rx="12" ry="6" fill="#4A7C59" transform="rotate(30 200 255)" style="animation-delay: 0.46s" class="rose-bloom"/>
+                
+                <!-- Rose Blooms (Center) -->
+                <g class="rose-bloom" style="animation-delay: 0.5s">
+                    <ellipse cx="143" cy="130" rx="20" ry="25" fill="url(#rose1)" transform="rotate(-30 143 130)"/>
+                    <ellipse cx="143" cy="130" rx="20" ry="25" fill="url(#rose1)" transform="rotate(30 143 130)"/>
+                    <ellipse cx="143" cy="130" rx="20" ry="25" fill="url(#rose1)" transform="rotate(90 143 130)"/>
+                    <ellipse cx="143" cy="130" rx="20" ry="25" fill="url(#rose1)" transform="rotate(150 143 130)"/>
+                    <circle cx="143" cy="130" r="10" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Left) -->
+                <g class="rose-bloom" style="animation-delay: 0.6s">
+                    <ellipse cx="113" cy="150" rx="18" ry="23" fill="url(#rose2)" transform="rotate(-30 113 150)"/>
+                    <ellipse cx="113" cy="150" rx="18" ry="23" fill="url(#rose2)" transform="rotate(30 113 150)"/>
+                    <ellipse cx="113" cy="150" rx="18" ry="23" fill="url(#rose2)" transform="rotate(90 113 150)"/>
+                    <ellipse cx="113" cy="150" rx="18" ry="23" fill="url(#rose2)" transform="rotate(150 113 150)"/>
+                    <circle cx="113" cy="150" r="9" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Right) -->
+                <g class="rose-bloom" style="animation-delay: 0.55s">
+                    <ellipse cx="173" cy="142" rx="19" ry="24" fill="url(#rose1)" transform="rotate(-30 173 142)"/>
+                    <ellipse cx="173" cy="142" rx="19" ry="24" fill="url(#rose1)" transform="rotate(30 173 142)"/>
+                    <ellipse cx="173" cy="142" rx="19" ry="24" fill="url(#rose1)" transform="rotate(90 173 142)"/>
+                    <ellipse cx="173" cy="142" rx="19" ry="24" fill="url(#rose1)" transform="rotate(150 173 142)"/>
+                    <circle cx="173" cy="142" r="9" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Far Left) -->
+                <g class="rose-bloom" style="animation-delay: 0.65s">
+                    <ellipse cx="88" cy="172" rx="16" ry="20" fill="url(#rose3)" transform="rotate(-30 88 172)"/>
+                    <ellipse cx="88" cy="172" rx="16" ry="20" fill="url(#rose3)" transform="rotate(30 88 172)"/>
+                    <ellipse cx="88" cy="172" rx="16" ry="20" fill="url(#rose3)" transform="rotate(90 88 172)"/>
+                    <ellipse cx="88" cy="172" rx="16" ry="20" fill="url(#rose3)" transform="rotate(150 88 172)"/>
+                    <circle cx="88" cy="172" r="8" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Far Right) -->
+                <g class="rose-bloom" style="animation-delay: 0.58s">
+                    <ellipse cx="198" cy="167" rx="17" ry="21" fill="url(#rose2)" transform="rotate(-30 198 167)"/>
+                    <ellipse cx="198" cy="167" rx="17" ry="21" fill="url(#rose2)" transform="rotate(30 198 167)"/>
+                    <ellipse cx="198" cy="167" rx="17" ry="21" fill="url(#rose2)" transform="rotate(90 198 167)"/>
+                    <ellipse cx="198" cy="167" rx="17" ry="21" fill="url(#rose2)" transform="rotate(150 198 167)"/>
+                    <circle cx="198" cy="167" r="8" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Bottom Left) -->
+                <g class="rose-bloom" style="animation-delay: 0.7s">
+                    <ellipse cx="128" cy="182" rx="15" ry="19" fill="url(#rose1)" transform="rotate(-30 128 182)"/>
+                    <ellipse cx="128" cy="182" rx="15" ry="19" fill="url(#rose1)" transform="rotate(30 128 182)"/>
+                    <ellipse cx="128" cy="182" rx="15" ry="19" fill="url(#rose1)" transform="rotate(90 128 182)"/>
+                    <ellipse cx="128" cy="182" rx="15" ry="19" fill="url(#rose1)" transform="rotate(150 128 182)"/>
+                    <circle cx="128" cy="182" r="7" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Rose Blooms (Bottom Right) -->
+                <g class="rose-bloom" style="animation-delay: 0.62s">
+                    <ellipse cx="158" cy="177" rx="16" ry="20" fill="url(#rose3)" transform="rotate(-30 158 177)"/>
+                    <ellipse cx="158" cy="177" rx="16" ry="20" fill="url(#rose3)" transform="rotate(30 158 177)"/>
+                    <ellipse cx="158" cy="177" rx="16" ry="20" fill="url(#rose3)" transform="rotate(90 158 177)"/>
+                    <ellipse cx="158" cy="177" rx="16" ry="20" fill="url(#rose3)" transform="rotate(150 158 177)"/>
+                    <circle cx="158" cy="177" r="7" fill="#FFE5EC"/>
+                </g>
+                
+                <!-- Ribbon Bow -->
+                <g class="rose-bloom" style="animation-delay: 0.8s">
+                    <ellipse cx="120" cy="320" rx="40" ry="15" fill="url(#ribbon)" transform="rotate(-20 120 320)"/>
+                    <ellipse cx="180" cy="320" rx="40" ry="15" fill="url(#ribbon)" transform="rotate(20 180 320)"/>
+                    <circle cx="150" cy="315" r="12" fill="url(#ribbon)"/>
+                    <path d="M 150 315 L 130 350 L 125 355" stroke="url(#ribbon)" stroke-width="8" fill="none" stroke-linecap="round"/>
+                    <path d="M 150 315 L 170 350 L 175 355" stroke="url(#ribbon)" stroke-width="8" fill="none" stroke-linecap="round"/>
+                </g>
+            </svg>
+            
+            <p class="bouquet-message">
+                These roses represent the beauty and love you bring into my life every single day. 
+                Happy Rose Day, my precious one! 🌹💕
+            </p>
+            
+            <button class="close-bouquet" id="closeBouquet">Thank You, My Love! 💖</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with endless love for the most wonderful person in the world</p>
+        <p class="signature">Forever yours... 💕</p>
+    </footer>
+
+    <script>
+        // Create floating rose petals
+        function createPetal() {
+            const petal = document.createElement('div');
+            petal.className = 'petal';
+            petal.style.left = Math.random() * 100 + 'vw';
+            petal.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            petal.style.animationDelay = Math.random() * 5 + 's';
+            document.getElementById('petals-container').appendChild(petal);
+            
+            setTimeout(() => petal.remove(), 10000);
+        }
+
+        // Generate petals periodically
+        setInterval(createPetal, 300);
+        for(let i = 0; i < 10; i++) {
+            setTimeout(createPetal, i * 200);
+        }
+
+        // Calculate time together (from 2 years ago)
+        function updateTimer() {
+            const startDate = new Date();
+            startDate.setFullYear(startDate.getFullYear() - 2);
+            
+            const now = new Date();
+            const diff = now - startDate;
+            
+            const years = 2;
+            const months = Math.floor(diff / (1000 * 60 * 60 * 24 * 30.44));
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            
+            document.getElementById('years').textContent = years;
+            document.getElementById('months').textContent = months;
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+        }
+
+        updateTimer();
+        setInterval(updateTimer, 3600000); // Update every hour
+
+        // Popup functionality
+        const loveButton = document.getElementById('loveButton');
+        const popup = document.getElementById('popup');
+        const popupOverlay = document.getElementById('popupOverlay');
+        const closePopup = document.getElementById('closePopup');
+
+        loveButton.addEventListener('click', () => {
+            popup.classList.add('active');
+            popupOverlay.classList.add('active');
+            createHeartRain();
+        });
+
+        closePopup.addEventListener('click', () => {
+            popup.classList.remove('active');
+            popupOverlay.classList.remove('active');
+        });
+
+        popupOverlay.addEventListener('click', () => {
+            popup.classList.remove('active');
+            popupOverlay.classList.remove('active');
+        });
+
+        // Heart rain effect
+        function createHeartRain() {
+            for(let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart';
+                    heart.textContent = '❤️';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => heart.remove(), 3000);
+                }, i * 100);
+            }
+        }
+
+        // Add hover effects to memory cards
+        document.querySelectorAll('.memory-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.borderLeft = '5px solid var(--rose-red)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.borderLeft = 'none';
+            });
+        });
+
+        // Add sparkle effect on mouse move
+        document.addEventListener('mousemove', (e) => {
+            if(Math.random() > 0.95) {
+                const sparkle = document.createElement('div');
+                sparkle.style.position = 'fixed';
+                sparkle.style.left = e.clientX + 'px';
+                sparkle.style.top = e.clientY + 'px';
+                sparkle.style.width = '4px';
+                sparkle.style.height = '4px';
+                sparkle.style.background = 'var(--gold)';
+                sparkle.style.borderRadius = '50%';
+                sparkle.style.pointerEvents = 'none';
+                sparkle.style.zIndex = '9999';
+                sparkle.style.animation = 'sparkle 1s ease-out forwards';
+                document.body.appendChild(sparkle);
+                
+                setTimeout(() => sparkle.remove(), 1000);
+            }
+        });
+
+        // Add sparkle animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes sparkle {
+                0% {
+                    transform: scale(0);
+                    opacity: 1;
+                }
+                100% {
+                    transform: scale(3);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Rose Day Button Functionality
+        const roseButton = document.getElementById('roseButton');
+        const bouquetContainer = document.getElementById('bouquetContainer');
+        const bouquetOverlay = document.getElementById('bouquetOverlay');
+        const closeBouquet = document.getElementById('closeBouquet');
+
+        roseButton.addEventListener('click', () => {
+            // Create falling roses
+            createFallingRoses();
+            
+            // Show bouquet after roses fall
+            setTimeout(() => {
+                bouquetContainer.classList.add('active');
+                bouquetOverlay.classList.add('active');
+            }, 2000);
+        });
+
+        closeBouquet.addEventListener('click', () => {
+            bouquetContainer.classList.remove('active');
+            bouquetOverlay.classList.remove('active');
+        });
+
+        bouquetOverlay.addEventListener('click', () => {
+            bouquetContainer.classList.remove('active');
+            bouquetOverlay.classList.remove('active');
+        });
+
+        function createFallingRoses() {
+            const roseEmojis = ['🌹', '🌺', '🌷', '💐', '🌸'];
+            
+            for(let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const rose = document.createElement('div');
+                    rose.className = 'falling-rose';
+                    rose.textContent = roseEmojis[Math.floor(Math.random() * roseEmojis.length)];
+                    rose.style.left = Math.random() * 100 + 'vw';
+                    rose.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                    rose.style.animationDelay = (Math.random() * 0.5) + 's';
+                    document.body.appendChild(rose);
+                    
+                    setTimeout(() => rose.remove(), 5000);
+                }, i * 50);
+            }
+        }
+    </script>
+</body>
+</html>
